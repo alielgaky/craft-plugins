@@ -1,0 +1,7 @@
+{
+  "name": "openverse",
+  "version": "0.1.0",
+  "description": "Find openly licensed sound effects (and images) on Openverse, download them into your project and keep a CREDITS.md for attribution.",
+  "keywords": ["openverse", "sound effects", "sfx", "creative commons", "audio", "video"],
+  "license": "MIT"
+}

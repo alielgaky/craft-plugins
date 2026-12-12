@@ -1,0 +1,22 @@
+{
+  "name": "craft-plugins",
+  "owner": { "name": "craft-plugins" },
+  "metadata": {
+    "description": "Claude Code plugins for video work: Openverse sound effects and EffectCraft motion graphics.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "openverse",
+      "source": "./openverse",
+      "description": "Find openly licensed sound effects on Openverse and download them with credits.",
+      "category": "media"
+    },
+    {
+      "name": "effectcraft",
+      "source": "./effectcraft",
+      "description": "Let Claude build, preview and render motion graphics in EffectCraft.",
+      "category": "media"
+    }
+  ]
+}

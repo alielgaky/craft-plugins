@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "effectcraft": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/effectcraft_mcp.py"]
+    }
+  }
+}

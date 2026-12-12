@@ -1,0 +1,7 @@
+{
+  "name": "effectcraft",
+  "version": "0.1.0",
+  "description": "Let Claude build, preview and render motion graphics in EffectCraft, the free open-source motion graphics app, through EffectCraft's own MCP server.",
+  "keywords": ["effectcraft", "artcraft", "motion graphics", "animation", "video", "mcp"],
+  "license": "MIT"
+}
