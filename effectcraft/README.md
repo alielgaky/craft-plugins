@@ -24,6 +24,10 @@ You can also just ask: "make the title bounce in", "add a glow to the logo", "re
 ## Requirements
 
 - EffectCraft 0.26 or newer, installed. The CLI ships with the desktop app. On macOS it's also a separate `effectcraft-cli-…-macos-universal.zip` download.
+- **macOS:** the app that ArtCraft Launcher 0.20 installs (EffectCraft 0.26) doesn't include `effectcraft-cli` yet. Install the separate CLI into `~/.local/bin`:
+  ```bash
+  curl -L -o /tmp/ec-cli.zip https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip && mkdir -p ~/.local/bin && unzip -o -j /tmp/ec-cli.zip '*effectcraft-cli' -d ~/.local/bin && chmod +x ~/.local/bin/effectcraft-cli && ~/.local/bin/effectcraft-cli --version
+  ```
 - Python 3, which is used only to find and start the CLI.
 - **Windows:** if `python3` isn't on your PATH, skip the plugin's server and register the CLI directly:
   ```powershell
