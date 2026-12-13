@@ -9,15 +9,13 @@ Two independent Claude Code plugins for video work. Install either one, or both.
 
 ## Install
 
-From a local copy of this folder:
+In Claude Code:
 
 ```
-/plugin marketplace add /path/to/craft-plugins
+/plugin marketplace add alielgaky/craft-plugins
 /plugin install openverse@craft-plugins
 /plugin install effectcraft@craft-plugins
 ```
-
-Once it's on GitHub, use `/plugin marketplace add <owner>/<repo>` instead.
 
 To try a plugin without installing it: `claude --plugin-dir /path/to/craft-plugins/openverse`.
 

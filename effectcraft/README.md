@@ -1,5 +1,7 @@
 # effectcraft: motion graphics with Claude
 
+Install: `/plugin marketplace add alielgaky/craft-plugins`, then `/plugin install effectcraft@craft-plugins`.
+
 A Claude Code plugin that lets Claude build, preview and render animations in [EffectCraft](https://getartcraft.com/apps/effectcraft), the free, open-source motion-graphics app from ArtCraft. It connects to EffectCraft's own agent interface (`effectcraft-cli mcp`), so anything you can do in the app, Claude can do too.
 
 ```

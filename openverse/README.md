@@ -1,5 +1,7 @@
 # openverse: sound effects for your videos
 
+Install: `/plugin marketplace add alielgaky/craft-plugins`, then `/plugin install openverse@craft-plugins`.
+
 A Claude Code plugin that finds openly licensed sound effects on [Openverse](https://openverse.org), downloads the ones you pick, and keeps a `CREDITS.md` so attribution is ready when you publish.
 
 ```
