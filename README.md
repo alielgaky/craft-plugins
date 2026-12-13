@@ -4,8 +4,8 @@ Two independent Claude Code plugins for video work. Install either one, or both.
 
 | Plugin | What it does |
 |---|---|
-| [`openverse`](openverse/) | `/sfx`: find openly licensed sound effects on Openverse, download the ones you pick, and keep a `CREDITS.md`. |
-| [`effectcraft`](effectcraft/) | `/ec-new`, `/ec-preview`, `/ec-render`: Claude builds, checks and renders motion graphics in EffectCraft. |
+| [`openverse`](openverse/) | `/openverse:sfx`: find openly licensed sound effects on Openverse, download the ones you pick, and keep a `CREDITS.md`. |
+| [`effectcraft`](effectcraft/) | `/effectcraft:ec-new`, `/effectcraft:ec-preview`, `/effectcraft:ec-render`: Claude builds, checks and renders motion graphics in EffectCraft. |
 
 ## Install
 

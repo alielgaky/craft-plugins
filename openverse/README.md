@@ -5,9 +5,9 @@ Install: `/plugin marketplace add alielgaky/craft-plugins`, then `/plugin instal
 A Claude Code plugin that finds openly licensed sound effects on [Openverse](https://openverse.org), downloads the ones you pick, and keeps a `CREDITS.md` so attribution is ready when you publish.
 
 ```
-/sfx door slam, wooden
-/sfx whoosh under 2 seconds
-/sfx rain ambience longer
+/openverse:sfx door slam, wooden
+/openverse:sfx whoosh under 2 seconds
+/openverse:sfx rain ambience longer
 ```
 
 You can also just ask in plain words ("find me a camera shutter sound"). Claude shows a numbered list with each clip's length, license, quality and creator. You say which ones you want, and they're saved to `sfx/` in your project.
